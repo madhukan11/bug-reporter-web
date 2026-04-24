@@ -12,11 +12,11 @@ export default function StatusBanner({ type, message, ticketUrl }: StatusBannerP
   const getIcon = () => {
     switch (type) {
       case 'success':
-        return <CheckCircle className="h-5 w-5 text-green-400" />;
+        return <CheckCircle className="h-5 w-5 text-green-500" />;
       case 'error':
-        return <XCircle className="h-5 w-5 text-red-400" />;
+        return <XCircle className="h-5 w-5 text-red-500" />;
       case 'info':
-        return <AlertCircle className="h-5 w-5 text-blue-400" />;
+        return <AlertCircle className="h-5 w-5 text-indigo-500" />;
     }
   };
 
@@ -27,7 +27,7 @@ export default function StatusBanner({ type, message, ticketUrl }: StatusBannerP
       case 'error':
         return 'bg-red-50 border-red-200';
       case 'info':
-        return 'bg-blue-50 border-[#3B82F6]';
+        return 'bg-indigo-50 border-indigo-200';
     }
   };
 
@@ -43,7 +43,7 @@ export default function StatusBanner({ type, message, ticketUrl }: StatusBannerP
                 href={ticketUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-blue-600 hover:text-blue-700 font-semibold underline"
+                className="text-indigo-600 hover:text-indigo-700 font-semibold underline"
               >
                 View ticket in Jira
               </a>

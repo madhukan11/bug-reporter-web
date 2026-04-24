@@ -41,7 +41,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
           type="text"
           value={bugReport.title}
           onChange={(e) => handleFieldChange('title', e.target.value)}
-          className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+          className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
           placeholder="Brief title for the bug"
         />
       </div>
@@ -54,7 +54,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
           value={bugReport.description}
           onChange={(e) => handleFieldChange('description', e.target.value)}
           rows={4}
-          className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+          className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
           placeholder="Detailed description of the issue"
         />
       </div>
@@ -71,7 +71,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
                 type="text"
                 value={step}
                 onChange={(e) => handleStepsChange(index, e.target.value)}
-                className="flex-1 px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+                className="flex-1 px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
                 placeholder="Step description"
               />
               <button
@@ -84,7 +84,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
           ))}
           <button
             onClick={addStep}
-            className="text-blue-600 hover:text-blue-700 text-sm font-semibold"
+            className="text-indigo-600 hover:text-indigo-700 text-sm font-semibold"
           >
             + Add Step
           </button>
@@ -100,7 +100,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
             value={bugReport.expectedBehavior}
             onChange={(e) => handleFieldChange('expectedBehavior', e.target.value)}
             rows={3}
-            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
             placeholder="What should happen"
           />
         </div>
@@ -113,7 +113,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
             value={bugReport.actualBehavior}
             onChange={(e) => handleFieldChange('actualBehavior', e.target.value)}
             rows={3}
-            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
             placeholder="What actually happens"
           />
         </div>
@@ -127,7 +127,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
           <select
             value={bugReport.severity}
             onChange={(e) => handleFieldChange('severity', e.target.value as BugReport['severity'])}
-            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
           >
             <option value="Critical">Critical</option>
             <option value="High">High</option>
@@ -144,7 +144,7 @@ export default function BugReportForm({ bugReport, onChange }: BugReportFormProp
             type="text"
             value={bugReport.environment}
             onChange={(e) => handleFieldChange('environment', e.target.value)}
-            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+            className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
             placeholder="Browser, OS, etc."
           />
         </div>

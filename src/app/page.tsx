@@ -169,17 +169,17 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="min-h-screen">
       {/* Header */}
-      <header className="bg-white shadow-sm border-b border-slate-100">
+      <header className="backdrop-blur-md bg-white/80 shadow-sm border-b border-slate-200/50 sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-6 py-6 flex justify-between items-center">
-          <div>
-            <h1 className="text-3xl font-bold text-slate-900">Bug Report Enhancer</h1>
-            <p className="text-sm text-slate-500 mt-1">AI-Powered Issue Tracking</p>
+          <div className="space-y-1">
+            <h1 className="text-3xl font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">Bug Report Enhancer</h1>
+            <p className="text-sm text-slate-600">AI-Powered Issue Tracking</p>
           </div>
           <Link
             href="/settings"
-            className="p-2.5 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg transition-all duration-200"
+            className="p-2.5 text-slate-600 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition-all duration-200"
           >
             <Settings className="h-5 w-5" />
           </Link>
@@ -190,13 +190,13 @@ export default function Home() {
       <main className="max-w-6xl mx-auto px-6 py-8">
         <div className="space-y-8">
           {/* Drop Zone */}
-          <div className="bg-white rounded-2xl shadow-md p-8 border border-slate-200">
+          <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg p-8 border border-slate-200/50 hover:shadow-xl transition-shadow">
             <h2 className="text-xl font-semibold text-slate-900 mb-6">Upload Screenshot</h2>
             <DropZone onFileSelect={handleFileSelect} selectedFiles={selectedFiles} />
           </div>
 
           {/* Additional Notes */}
-          <div className="bg-white rounded-2xl shadow-md p-8 border border-slate-200">
+          <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg p-8 border border-slate-200/50 hover:shadow-xl transition-shadow">
             <label className="block text-sm font-semibold text-slate-900 mb-3">
               Additional Notes (Optional)
             </label>
@@ -204,7 +204,7 @@ export default function Home() {
               value={userNotes}
               onChange={(e) => setUserNotes(e.target.value)}
               rows={3}
-              className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:border-transparent transition-all"
+              className="w-full px-4 py-3 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:border-transparent transition-all"
               placeholder="Any additional context or notes about the bug..."
             />
           </div>
@@ -214,7 +214,7 @@ export default function Home() {
             <button
               onClick={analyzeAndGenerate}
               disabled={selectedFiles.length === 0 || isAnalyzing}
-              className="px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed font-semibold transition-all duration-200 shadow-md hover:shadow-lg"
+              className="px-8 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 disabled:opacity-50 disabled:cursor-not-allowed font-semibold transition-all duration-200 shadow-lg hover:shadow-xl hover:scale-105 active:scale-95"
             >
               {isAnalyzing ? 'Analyzing...' : 'Analyse and Generate Report'}
             </button>
@@ -222,16 +222,16 @@ export default function Home() {
 
           {/* Bug Report Form */}
           {bugReport && (
-            <div className="bg-white rounded-lg shadow-sm border border-[#E5E7EB] p-6">
-              <h2 className="text-lg font-semibold text-[#111827] mb-4">Bug Report</h2>
+            <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg p-8 border border-slate-200/50">
+              <h2 className="text-xl font-semibold text-slate-900 mb-6">Bug Report</h2>
               <BugReportForm bugReport={bugReport} onChange={setBugReport} />
 
               {/* Create Jira Ticket Button */}
-              <div className="mt-6 flex justify-center">
+              <div className="mt-8 flex justify-center">
                 <button
                   onClick={createJiraTicket}
                   disabled={isCreating}
-                  className="px-6 py-3 bg-[#E31C3D] text-white rounded-md hover:bg-red-700 disabled:opacity-50 disabled:cursor-not-allowed font-medium transition-colors"
+                  className="px-8 py-3 bg-gradient-to-r from-pink-600 to-red-600 text-white rounded-lg hover:from-pink-700 hover:to-red-700 disabled:opacity-50 disabled:cursor-not-allowed font-semibold transition-all duration-200 shadow-lg hover:shadow-xl hover:scale-105 active:scale-95"
                 >
                   {isCreating ? 'Creating Ticket...' : 'Create Jira Ticket'}
                 </button>

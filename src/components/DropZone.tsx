@@ -57,8 +57,8 @@ export default function DropZone({ onFileSelect, selectedFiles }: DropZoneProps)
       <div
         className={`border-2 border-dashed rounded-xl p-12 text-center transition-all duration-200 ${
           isDragOver
-            ? 'border-blue-400 bg-blue-50'
-            : 'border-slate-300 hover:border-blue-400'
+            ? 'border-indigo-400 bg-indigo-50'
+            : 'border-slate-300 hover:border-indigo-400'
         }`}
         onDragOver={handleDragOver}
         onDragLeave={handleDragLeave}
@@ -93,7 +93,7 @@ export default function DropZone({ onFileSelect, selectedFiles }: DropZoneProps)
             <button
               type="button"
               onClick={handleChangeImage}
-              className="text-blue-600 hover:text-blue-700 text-sm font-semibold underline"
+              className="text-indigo-600 hover:text-indigo-700 text-sm font-semibold underline"
             >
               Change images
             </button>
@@ -110,8 +110,8 @@ export default function DropZone({ onFileSelect, selectedFiles }: DropZoneProps)
         ) : (
           <div className="space-y-4">
             <div className="flex items-center justify-center space-x-4">
-              <Upload className="h-12 w-12 text-blue-500" />
-              <Camera className="h-10 w-10 text-blue-500" />
+              <Upload className="h-12 w-12 text-indigo-500" />
+              <Camera className="h-10 w-10 text-indigo-500" />
             </div>
             <div>
               <p className="text-lg font-semibold text-slate-900">
